@@ -44,7 +44,7 @@
 ## Projects
 |Period|Name|Description|Role|Link|
 |------|----|-----------|----|----|
-|2026.03 ~ 현재|Mate|시공회사와 입찰분석회사 매칭 플랫폼|백엔드, 인프라 구축|비공개|
+|2026.03 ~ 현재|Mate|시공회사와 입찰분석회사 매칭 플랫폼|백엔드, 인프라 구축|[Link](https://github.com/orgs/mate-pjt)|
 |2025.07 ~ 2026.02|숨숨|호흡과 명상을 위한 애플리케이션|백엔드, 인프라 구축|[Link](https://github.com/pjt-soomsoom/backend)|
 |2025.02 ~ 현재|MOS|스터디 모집과 진행을 한 곳에서|기획, 백엔드, CICD 인프라 구축|[Link](https://github.com/shoon95/mos_backend)|
 |2024.09 ~ 2024.10|QueueTicket|대용량 트래픽과 동시성 문제를 고려한 티켓팅 서비스|백엔드, CICD 인프라 구축|[Link](https://github.com/QueueTicket)|
